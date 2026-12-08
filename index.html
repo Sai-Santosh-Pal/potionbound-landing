@@ -9,22 +9,28 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900" rel="stylesheet">
 </head>
-<body class="flex text-center flex-col items-center m-0 p-0 bg-[#d8bd9b] justify-center">
+<!-- bg-[#d8bd9b]  -->
+<body class="flex bg-[url('./assets/Background/Brown.png')] bg-repeat bg-size-[64px_64px] text-center flex-col items-center m-0 p-0 justify-between">
     <div class="nav h-[10vh] mt-2 max-h-[70px] p-5 font-[400] italic text-xl">
         Potionbound
     </div>
-    <div class="hero h-[88vh] flex flex-col items-center justify-center w-full">
-        <div class="text">
-            <div class="title text-7xl font-bold">POTIONBOUND</div>
-            <div class="description italic">a platformer game with potions!</div>
+    <div class="hero h-[85vh] flex flex-col items-center justify-center w-full">
+        <img class="h-100 border-1 border-black mb-5" src="assets/Screenshot From 2026-12-07 23-15-09.png" alt="">
+        <div class="text p-5 ">
+            <div class="title text-7xl font-bold text-[black">POTIONBOUND</div>
+            <div class="description italic ">a platformer game with potions!</div>
         </div>
         <div class="mt-8">
-            <div onclick="document.location.href = 'https://saidoestech.itch.io/potionbound'" class="bg-[#299155] border-2 border-[#00501b] hover:italic px-9 py-3 text-white cursor-pointer">play now!</div>
+            <div onclick="document.location.href = 'https://saidoestech.itch.io/potionbound'" class="bg-[url('assets/Terrain/green-block.png')] border-1 border-black bg-repeat bg-size-[64px_64px] hover:italic text-xl px-9 py-3 text-white cursor-pointer">play now on itch.io!</div>
         </div>
+    </div>
+    <div class="footer text-sm h-[5vh]">
+        made with <3 by <a class="italic underline" href="https://saidoes.dev">sai</a> - built in pygame - hosted on itch.io
     </div>
 </body>
 <style>
     *{
+        transition: all 0.2s ease-in;
         font-family: 'Bitcount Grid Double';
     }
 </style>
